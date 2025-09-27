@@ -1,0 +1,9 @@
+{
+  "name": "لغة بلس",
+  "short_name": "لغة بلس",
+  "description": "تطبيق تعلم لغات الإشارة",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#1a5d1a",
+  "theme_color": "#1a365d"
+}
